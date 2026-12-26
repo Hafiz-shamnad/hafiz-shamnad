@@ -14,7 +14,7 @@ I came to defence through ethical hacking and CTFs, so I start with one question
       <p><sub>Python, FastAPI, Next.js, Nmap, SQLite</sub></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Hafiz-shamnad/Project-X-Web"><img src="assets/projectx.png" alt="Project-X" width="100%"></a>
+      <a href="https://github.com/Hafiz-shamnad/0xArena"><img src="assets/projectx.png" alt="0xArena" width="100%"></a>
       <p>An open-source CTF platform with teams, role-based access, server-side flag checking and live leaderboards.</p>
       <p><sub>Next.js, Node.js, PostgreSQL, Docker</sub></p>
     </td>
