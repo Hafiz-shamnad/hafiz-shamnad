@@ -36,7 +36,7 @@ I came to defence through ethical hacking and CTFs, so I start with one question
 ## Highlights
 
 - **TCS HackQuest Season 10:** finished in the Top 10 of a national CTF
-- **TryHackMe:** Top 2%, with 100+ challenges solved
+- **TryHackMe:** Top 1%, with 100+ challenges solved
 - **Responsible disclosure:** reported exposed personal data, a session hijacking flaw and a database vulnerability to the affected organizations
 - **ROOT RIET:** co-founded the student security community, started its CTF team and trained 600+ students
 
